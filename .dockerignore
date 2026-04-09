@@ -1,0 +1,15 @@
+# Docker ignore
+.git
+.gitignore
+build/
+.dart_tool/
+.idea/
+.vscode/
+*.lock
+pubspec.lock
+node_modules/
+*.apk
+*.aab
+*.keystore
+.env
+*.jks
