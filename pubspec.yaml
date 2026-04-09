@@ -3,20 +3,61 @@ description: "Gestión de presupuesto personal - Aplicación móvil Flutter"
 publish_to: 'none'
 version: 1.0.0+1
 
+homepage: https://github.com/tu-usuario/nanobudget
+repository: https://github.com/tu-usuario/nanobudget
+
 environment:
   sdk: '>=3.0.0 <4.0.0'
 
+# Dependencias del proyecto
 dependencies:
   flutter:
     sdk: flutter
+  
+  # Base de datos local
   sqflite: ^2.3.0
   path: ^1.8.3
+  
+  # Gráficos
   fl_chart: ^0.66.0
+  
+  # Utils adicionales
+  intl: ^0.18.1           # Format fechas/números
+  equatable: ^2.0.5       # Comparación de objetos
 
+# Dependencias de desarrollo
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^3.0.0
+  
+  # Testing
+  mocktail: ^1.0.1        # Mocks para tests
+  bloc_test: ^9.1.5      # Tests para BLoC
+  
+  # Análisis
+  pedometer: ^3.0.0      # Linter adicional
 
+# Configuración de Flutter
 flutter:
   uses-material-design: true
+  
+  # Assets (descomenta si tenés archivos)
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
+  
+  # Fuentes (descomenta si tenés fuentes custom)
+  # fonts:
+  #   - family: Roboto
+  #     fonts:
+  #       - asset: fonts/Roboto-Regular.ttf
+  #       - asset: fonts/Roboto-Bold.ttf
+  #         weight: 700
+
+  # Generar app icon desde esta imagen
+  # Para generar: flutter pub run flutter_launcher_icons
+  # app_icon: "assets/icons/app_icon.png"
+
+# Configuración de release
+# flutter pub run flutter_launcher_icons para generar iconos
